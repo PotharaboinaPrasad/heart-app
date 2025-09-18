@@ -1,0 +1,2 @@
+ID,Age,Sex,CP,BP,Chol,Thalach,Oldpeak,Exang,Prediction,Probability,Model,Timestamp
+1,22.0,0.0,1.0,150.0,50.0,180.0,5.0,1.0,Low Risk,0.47,rf,2025-09-18 11:37:10
